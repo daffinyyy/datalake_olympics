@@ -1,0 +1,17 @@
+{
+    "name": "per_country_1896_2022",
+    "source": "dados da /raw",
+    "description": "",
+    "columns": {
+        "country_noc": "object",
+        "country": "object",
+        "gold": "int64",
+        "silver": "int64",
+        "bronze": "int64",
+        "total": "int64"
+    },
+    "num_rows": 154,
+    "num_columns": 6,
+    "collected_at": "2026-03-28",
+    "observations": ""
+}

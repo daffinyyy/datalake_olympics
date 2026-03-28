@@ -1,0 +1,20 @@
+{
+    "name": "winter_olympics",
+    "source": "dados da /raw",
+    "description": "",
+    "columns": {
+        "year": "int64",
+        "edition": "object",
+        "edition_id": "int64",
+        "country": "object",
+        "country_noc": "object",
+        "gold": "int64",
+        "silver": "int64",
+        "bronze": "int64",
+        "total": "int64"
+    },
+    "num_rows": 439,
+    "num_columns": 9,
+    "collected_at": "2026-03-28",
+    "observations": ""
+}

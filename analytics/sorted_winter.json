@@ -1,0 +1,17 @@
+{
+    "name": "sorted_winter",
+    "source": "Derivado da camada processed",
+    "description": "Dataset analítico pronto para consumo: sorted_winter",
+    "columns": {
+        "country": "object",
+        "country_noc": "object",
+        "gold": "int64",
+        "silver": "int64",
+        "bronze": "int64",
+        "total": "int64"
+    },
+    "num_rows": 46,
+    "num_columns": 6,
+    "collected_at": "2026-03-28",
+    "observations": "Dados ordenados para análise"
+}

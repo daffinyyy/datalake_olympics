@@ -1,0 +1,155 @@
+country_noc,country,gold,silver,bronze,total
+AFG,Afghanistan,0,0,2,2
+AHO,Netherlands Antilles,0,1,0,1
+ALG,Algeria,5,4,8,17
+ANZ,Australasia,3,4,5,12
+ARG,Argentina,21,26,30,77
+ARM,Armenia,2,8,8,18
+AUS,Australia,168,177,218,563
+AUT,Austria,96,128,137,361
+AZE,Azerbaijan,7,14,28,49
+BAH,The Bahamas,8,2,6,16
+BAR,Barbados,0,0,1,1
+BDI,Burundi,1,1,0,2
+BEL,Belgium,50,60,71,181
+BER,Bermuda,1,0,1,2
+BLR,Belarus,21,37,47,105
+BOH,Bohemia,0,1,5,6
+BOT,Botswana,0,1,1,2
+BRA,Brazil,37,42,71,150
+BRN,Bahrain,2,2,0,4
+BUL,Bulgaria,55,90,85,230
+BUR,Burkina Faso,0,0,1,1
+CAN,Canada,148,184,221,553
+CHI,Chile,2,7,4,13
+CHN,People's Republic of China,285,231,197,713
+CIV,Côte d'Ivoire,1,1,2,4
+CMR,Cameroon,3,1,2,6
+COL,Colombia,5,13,16,34
+CRC,Costa Rica,1,1,2,4
+CRO,Croatia,18,19,15,52
+CUB,Cuba,84,69,82,235
+CYP,Cyprus,0,1,0,1
+CZE,Czechia,29,33,39,101
+DEN,Denmark,51,86,84,221
+DJI,Djibouti,0,0,1,1
+DOM,Dominican Republic,3,5,4,12
+ECU,Ecuador,3,2,0,5
+EGY,Egypt,8,10,18,36
+ERI,Eritrea,0,0,1,1
+ESP,Spain,49,73,52,174
+EST,Estonia,14,11,19,44
+ETH,Ethiopia,23,12,23,58
+EUN,Unified Team,54,44,37,135
+FIJ,Fiji,2,0,1,3
+FIN,Finland,151,152,186,489
+FRA,France,287,308,356,951
+FRG,West Germany,67,82,94,243
+GAB,Gabon,0,1,0,1
+GBR,Great Britain,312,339,337,988
+GDR,East Germany,192,165,162,519
+GEO,Georgia,10,12,18,40
+GER,Germany,355,377,366,1098
+GHA,Ghana,0,1,4,5
+GRE,Greece,44,59,54,157
+GRN,Grenada,1,1,1,3
+GUA,Guatemala,0,1,0,1
+GUY,Guyana,0,0,1,1
+HAI,Haiti,0,1,1,2
+HKG,"Hong Kong, China",2,3,4,9
+HUN,Hungary,186,163,186,535
+INA,Indonesia,8,14,15,37
+IND,India,10,9,16,35
+IOA,Independent Olympic Athletes,1,1,3,5
+IRI,Islamic Republic of Iran,24,23,29,76
+IRL,Ireland,11,11,16,38
+IRQ,Iraq,0,0,1,1
+ISL,Iceland,0,2,2,4
+ISR,Israel,3,1,9,13
+ISV,United States Virgin Islands,0,1,0,1
+ITA,Italy,271,244,274,789
+JAM,Jamaica,26,36,26,88
+JOR,Jordan,1,1,1,3
+JPN,Japan,186,178,211,575
+KAZ,Kazakhstan,15,24,40,79
+KEN,Kenya,35,42,36,113
+KGZ,Kyrgyzstan,0,3,4,7
+KOR,Republic of Korea,129,121,116,366
+KOS,Kosovo,3,0,0,3
+KSA,Kingdom of Saudi Arabia,0,2,2,4
+KUW,Kuwait,0,0,3,3
+LAT,Latvia,5,14,12,31
+LBN,Lebanon,0,2,2,4
+LIE,Liechtenstein,2,2,6,10
+LTU,Lithuania,6,7,13,26
+LUX,Luxembourg,3,4,0,7
+MAR,Morocco,7,5,12,24
+MAS,Malaysia,0,8,5,13
+MDA,Republic of Moldova,0,2,4,6
+MEX,Mexico,13,24,35,72
+MGL,Mongolia,2,11,17,30
+MIX,Mixed team,4,2,4,10
+MKD,North Macedonia,0,1,1,2
+MNE,Montenegro,0,1,0,1
+MON,Monaco,0,0,1,1
+MOZ,Mozambique,1,0,1,2
+MRI,Mauritius,0,0,1,1
+NAM,Namibia,0,5,0,5
+NED,Netherlands,151,156,172,479
+NGR,Nigeria,3,11,13,27
+NIG,Niger,0,1,1,2
+NOR,Norway,208,188,173,569
+NZL,New Zealand,55,35,53,143
+PAK,Pakistan,3,3,4,10
+PAN,Panama,1,0,2,3
+PAR,Paraguay,0,1,0,1
+PER,Peru,1,3,0,4
+PHI,Philippines,1,5,8,14
+POL,Poland,82,98,149,329
+POR,Portugal,5,9,14,28
+PRK,Democratic People's Republic of Korea,16,17,24,57
+PUR,Puerto Rico,2,2,6,10
+QAT,Qatar,2,2,4,8
+ROC,ROC,28,46,46,120
+ROU,Romania,90,97,122,309
+RSA,South Africa,27,34,30,91
+RUS,Russian Federation,194,169,188,551
+SAM,Samoa,0,1,0,1
+SCG,Serbia and Montenegro,2,4,3,9
+SEN,Senegal,0,1,0,1
+SGP,Singapore,1,2,2,5
+SLO,Slovenia,12,17,23,52
+SMR,San Marino,0,1,2,3
+SRB,Serbia,6,7,11,24
+SRI,Sri Lanka,0,2,0,2
+SUD,Sudan,0,1,0,1
+SUI,Switzerland,123,134,132,389
+SUR,Suriname,1,0,1,2
+SVK,Slovakia,14,18,10,42
+SWE,Sweden,216,233,248,697
+SYR,Syrian Arab Republic,1,1,2,4
+TAN,United Republic of Tanzania,0,2,0,2
+TCH,Czechoslovakia,51,58,62,171
+TGA,Tonga,0,1,0,1
+THA,Thailand,10,8,17,35
+TJK,Tajikistan,1,1,2,4
+TKM,Turkmenistan,0,1,0,1
+TOG,Togo,0,0,1,1
+TPE,Chinese Taipei,7,11,18,36
+TTO,Trinidad and Tobago,3,5,11,19
+TUN,Tunisia,5,3,7,15
+TUR,Türkiye,41,26,36,103
+UAE,United Arab Emirates,1,0,1,2
+UAR,United Arab Republic,0,1,1,2
+UGA,Uganda,4,4,3,11
+UKR,Ukraine,38,38,72,148
+URS,Soviet Union,473,376,355,1204
+URU,Uruguay,2,2,6,10
+USA,United States,1195,969,845,3009
+UZB,Uzbekistan,11,6,20,37
+VEN,Venezuela,3,7,9,19
+VIE,Vietnam,1,3,1,5
+WIF,West Indies Federation,0,0,2,2
+YUG,Yugoslavia,26,32,29,87
+ZAM,Zambia,0,1,1,2
+ZIM,Zimbabwe,3,4,1,8

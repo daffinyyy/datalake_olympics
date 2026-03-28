@@ -1,0 +1,47 @@
+country,country_noc,gold,silver,bronze,total
+Norway,NOR,148,134,123,405
+United States,USA,113,122,95,330
+Germany,GER,112,104,70,286
+Austria,AUT,71,88,91,250
+Canada,CAN,77,72,76,225
+Soviet Union,URS,78,57,59,194
+Sweden,SWE,65,51,60,176
+Finland,FIN,45,65,65,175
+Switzerland,SUI,63,47,58,168
+Netherlands,NED,53,49,45,147
+Italy,ITA,42,43,56,141
+France,FRA,41,42,55,138
+Russian Federation,RUS,46,39,35,120
+East Germany,GDR,39,36,35,110
+Republic of Korea,KOR,33,30,16,79
+People's Republic of China,CHN,22,32,23,77
+Japan,JPN,17,28,31,76
+ROC,ROC,8,18,23,49
+West Germany,FRG,11,15,13,39
+Czechia,CZE,10,11,13,34
+Great Britain,GBR,12,5,17,34
+Czechoslovakia,TCH,2,8,15,25
+Slovenia,SLO,4,8,12,24
+Poland,POL,7,7,9,23
+Unified Team,EUN,9,6,8,23
+Belarus,BLR,8,7,5,20
+Australia,AUS,6,7,6,19
+Croatia,CRO,4,6,1,11
+Liechtenstein,LIE,2,2,6,10
+Latvia,LAT,1,3,6,10
+Slovakia,SVK,4,4,2,10
+Hungary,HUN,2,2,6,10
+Ukraine,UKR,3,2,4,9
+Belgium,BEL,2,2,4,8
+Kazakhstan,KAZ,1,3,4,8
+Estonia,EST,4,2,2,8
+New Zealand,NZL,2,2,2,6
+Bulgaria,BUL,1,2,3,6
+Spain,ESP,1,1,3,5
+Yugoslavia,YUG,0,3,1,4
+Democratic People's Republic of Korea,PRK,0,1,1,2
+Luxembourg,LUX,0,2,0,2
+Romania,ROU,0,0,1,1
+Mixed team,MIX,1,0,0,1
+Denmark,DEN,0,1,0,1
+Uzbekistan,UZB,1,0,0,1

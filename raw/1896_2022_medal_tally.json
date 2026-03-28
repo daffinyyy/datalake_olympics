@@ -1,0 +1,20 @@
+{
+    "name": "1896_2022_medal_tally",
+    "source": "https://basedosdados.org/dataset/62f8cb83-ac37-48be-874b-b94dd92d3e2b?table=567b1ccd-d8c2-4616-bacb-cf5c0e7b8d89",
+    "description": "Dados olímpicos de 1896 a 2022",
+    "columns": {
+        "year": "int64",
+        "edition": "object",
+        "edition_id": "int64",
+        "country": "object",
+        "country_noc": "object",
+        "gold": "int64",
+        "silver": "int64",
+        "bronze": "int64",
+        "total": "int64"
+    },
+    "num_rows": 1807,
+    "num_columns": 9,
+    "collected_at": "2026-03-28",
+    "observations": ""
+}

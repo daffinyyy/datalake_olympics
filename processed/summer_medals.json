@@ -1,0 +1,17 @@
+{
+    "name": "summer_medals",
+    "source": "dados da /raw",
+    "description": "",
+    "columns": {
+        "country_noc": "object",
+        "country": "object",
+        "gold": "int64",
+        "silver": "int64",
+        "bronze": "int64",
+        "total": "int64"
+    },
+    "num_rows": 163,
+    "num_columns": 6,
+    "collected_at": "2026-03-28",
+    "observations": ""
+}

@@ -1,0 +1,440 @@
+year,edition,edition_id,country,country_noc,gold,silver,bronze,total
+1924,1924 Winter Olympics,29,Canada,CAN,1,0,0,1
+1924,1924 Winter Olympics,29,Sweden,SWE,1,1,0,2
+1924,1924 Winter Olympics,29,Mixed team,MIX,1,0,0,1
+1924,1924 Winter Olympics,29,Austria,AUT,2,1,0,3
+1928,1928 Winter Olympics,30,France,FRA,1,0,0,1
+1928,1928 Winter Olympics,30,Canada,CAN,1,0,0,1
+1932,1932 Winter Olympics,31,Sweden,SWE,1,2,0,3
+1932,1932 Winter Olympics,31,Switzerland,SUI,0,1,0,1
+1932,1932 Winter Olympics,31,Austria,AUT,1,1,0,2
+1932,1932 Winter Olympics,31,France,FRA,1,0,0,1
+1936,1936 Winter Olympics,32,Switzerland,SUI,1,2,0,3
+1936,1936 Winter Olympics,32,Germany,GER,3,3,0,6
+1936,1936 Winter Olympics,32,Canada,CAN,0,1,0,1
+1948,1948 Winter Olympics,33,Belgium,BEL,1,1,0,2
+1948,1948 Winter Olympics,33,Czechoslovakia,TCH,0,1,0,1
+1948,1948 Winter Olympics,33,Hungary,HUN,0,1,0,1
+1948,1948 Winter Olympics,33,Italy,ITA,1,0,0,1
+1952,1952 Winter Olympics,34,Great Britain,GBR,1,0,0,1
+1952,1952 Winter Olympics,34,Netherlands,NED,0,3,0,3
+1956,1956 Winter Olympics,35,Japan,JPN,0,1,0,1
+1956,1956 Winter Olympics,35,Italy,ITA,1,2,0,3
+1960,1960 Winter Olympics,36,Norway,NOR,3,3,0,6
+1960,1960 Winter Olympics,36,Czechoslovakia,TCH,0,1,0,1
+1960,1960 Winter Olympics,36,Switzerland,SUI,2,0,0,2
+1964,1964 Winter Olympics,37,Great Britain,GBR,1,0,0,1
+1964,1964 Winter Olympics,37,Netherlands,NED,1,1,0,2
+1964,1964 Winter Olympics,37,France,FRA,3,4,0,7
+1964,1964 Winter Olympics,37,Democratic People's Republic of Korea,PRK,0,1,0,1
+1968,1968 Winter Olympics,38,Italy,ITA,4,0,0,4
+1972,1972 Winter Olympics,39,Canada,CAN,0,1,0,1
+1972,1972 Winter Olympics,39,Poland,POL,1,0,0,1
+1972,1972 Winter Olympics,39,Spain,ESP,1,0,0,1
+1976,1976 Winter Olympics,40,Czechoslovakia,TCH,0,1,0,1
+1976,1976 Winter Olympics,40,Great Britain,GBR,1,0,0,1
+1980,1980 Winter Olympics,41,Liechtenstein,LIE,2,2,0,4
+1980,1980 Winter Olympics,41,Hungary,HUN,0,1,0,1
+1980,1980 Winter Olympics,41,Great Britain,GBR,1,0,0,1
+1980,1980 Winter Olympics,41,Japan,JPN,0,1,0,1
+1980,1980 Winter Olympics,41,Italy,ITA,0,2,0,2
+1984,1984 Winter Olympics,42,Great Britain,GBR,1,0,0,1
+1984,1984 Winter Olympics,42,United States,USA,4,4,0,8
+1984,1984 Winter Olympics,42,Italy,ITA,2,0,0,2
+1984,1984 Winter Olympics,42,Japan,JPN,0,1,0,1
+1984,1984 Winter Olympics,42,Yugoslavia,YUG,0,1,0,1
+1992,1992 Winter Olympics,44,Luxembourg,LUX,0,2,0,2
+1992,1992 Winter Olympics,44,New Zealand,NZL,0,1,0,1
+1992,1992 Winter Olympics,44,People's Republic of China,CHN,0,3,0,3
+1994,1994 Winter Olympics,45,Kazakhstan,KAZ,1,2,0,3
+1994,1994 Winter Olympics,45,Uzbekistan,UZB,1,0,0,1
+1994,1994 Winter Olympics,45,Belarus,BLR,0,2,0,2
+1994,1994 Winter Olympics,45,Sweden,SWE,2,1,0,3
+1998,1998 Winter Olympics,46,Denmark,DEN,0,1,0,1
+1998,1998 Winter Olympics,46,Bulgaria,BUL,1,0,0,1
+1998,1998 Winter Olympics,46,Ukraine,UKR,0,1,0,1
+2002,2002 Winter Olympics,47,Australia,AUS,2,0,0,2
+2002,2002 Winter Olympics,47,Croatia,CRO,3,1,0,4
+2002,2002 Winter Olympics,47,Czechia,CZE,1,2,0,3
+2002,2002 Winter Olympics,47,Republic of Korea,KOR,2,2,0,4
+2002,2002 Winter Olympics,47,Netherlands,NED,3,5,0,8
+2006,2006 Winter Olympics,49,Belarus,BLR,0,1,0,1
+2006,2006 Winter Olympics,49,Great Britain,GBR,0,1,0,1
+2006,2006 Winter Olympics,49,Croatia,CRO,1,2,0,3
+2006,2006 Winter Olympics,49,Slovakia,SVK,0,1,0,1
+2006,2006 Winter Olympics,49,Estonia,EST,3,0,0,3
+2006,2006 Winter Olympics,49,Japan,JPN,1,0,0,1
+2006,2006 Winter Olympics,49,Bulgaria,BUL,0,1,0,1
+2010,2010 Winter Olympics,57,Kazakhstan,KAZ,0,1,0,1
+2010,2010 Winter Olympics,57,Australia,AUS,2,1,0,3
+2010,2010 Winter Olympics,57,Great Britain,GBR,1,0,0,1
+2010,2010 Winter Olympics,57,Latvia,LAT,0,2,0,2
+2010,2010 Winter Olympics,57,Estonia,EST,0,1,0,1
+2014,2014 Winter Olympics,58,Slovakia,SVK,1,0,0,1
+2014,2014 Winter Olympics,58,Croatia,CRO,0,1,0,1
+2018,2018 Winter Olympics,60,Ukraine,UKR,1,0,0,1
+2018,2018 Winter Olympics,60,Belarus,BLR,2,1,0,3
+2018,2018 Winter Olympics,60,Hungary,HUN,1,0,0,1
+2018,2018 Winter Olympics,60,Slovakia,SVK,1,2,0,3
+2018,2018 Winter Olympics,60,Belgium,BEL,0,1,0,1
+2022,2022 Winter Olympics,62,Ukraine,UKR,0,1,0,1
+2022,2022 Winter Olympics,62,Spain,ESP,0,1,0,1
+2022,2022 Winter Olympics,62,Belarus,BLR,0,2,0,2
+2022,2022 Winter Olympics,62,New Zealand,NZL,2,1,0,3
+2022,2022 Winter Olympics,62,Great Britain,GBR,1,1,0,2
+1924,1924 Winter Olympics,29,United States,USA,1,2,1,4
+1924,1924 Winter Olympics,29,Switzerland,SUI,2,0,1,3
+1924,1924 Winter Olympics,29,Belgium,BEL,0,0,1,1
+1928,1928 Winter Olympics,30,Austria,AUT,0,3,1,4
+1928,1928 Winter Olympics,30,Switzerland,SUI,0,0,1,1
+1928,1928 Winter Olympics,30,Sweden,SWE,2,2,1,5
+1928,1928 Winter Olympics,30,Belgium,BEL,0,0,1,1
+1928,1928 Winter Olympics,30,Great Britain,GBR,0,0,1,1
+1928,1928 Winter Olympics,30,Germany,GER,0,0,1,1
+1928,1928 Winter Olympics,30,Finland,FIN,2,1,1,4
+1928,1928 Winter Olympics,30,Czechoslovakia,TCH,0,0,1,1
+1932,1932 Winter Olympics,31,Finland,FIN,1,1,1,3
+1932,1932 Winter Olympics,31,Hungary,HUN,0,0,1,1
+1936,1936 Winter Olympics,32,Hungary,HUN,0,0,1,1
+1936,1936 Winter Olympics,32,Great Britain,GBR,1,1,1,3
+1936,1936 Winter Olympics,32,France,FRA,0,0,1,1
+1948,1948 Winter Olympics,33,Canada,CAN,2,0,1,3
+1952,1952 Winter Olympics,34,United States,USA,4,6,1,11
+1952,1952 Winter Olympics,34,France,FRA,0,0,1,1
+1952,1952 Winter Olympics,34,Hungary,HUN,0,0,1,1
+1952,1952 Winter Olympics,34,Canada,CAN,1,0,1,2
+1952,1952 Winter Olympics,34,Italy,ITA,1,0,1,2
+1956,1956 Winter Olympics,35,Switzerland,SUI,3,2,1,6
+1956,1956 Winter Olympics,35,Hungary,HUN,0,0,1,1
+1956,1956 Winter Olympics,35,Poland,POL,0,0,1,1
+1956,1956 Winter Olympics,35,Finland,FIN,3,3,1,7
+1956,1956 Winter Olympics,35,Norway,NOR,2,1,1,4
+1956,1956 Winter Olympics,35,Germany,GER,1,0,1,2
+1960,1960 Winter Olympics,36,Italy,ITA,0,0,1,1
+1960,1960 Winter Olympics,36,Canada,CAN,2,1,1,4
+1960,1960 Winter Olympics,36,Germany,GER,4,3,1,8
+1960,1960 Winter Olympics,36,Netherlands,NED,0,1,1,2
+1960,1960 Winter Olympics,36,Poland,POL,0,1,1,2
+1964,1964 Winter Olympics,37,Sweden,SWE,3,3,1,7
+1964,1964 Winter Olympics,37,Czechoslovakia,TCH,0,0,1,1
+1964,1964 Winter Olympics,37,Canada,CAN,1,1,1,3
+1968,1968 Winter Olympics,38,Czechoslovakia,TCH,1,2,1,4
+1968,1968 Winter Olympics,38,Canada,CAN,1,1,1,3
+1968,1968 Winter Olympics,38,United States,USA,1,5,1,7
+1968,1968 Winter Olympics,38,Romania,ROU,0,0,1,1
+1972,1972 Winter Olympics,39,Japan,JPN,1,1,1,3
+1972,1972 Winter Olympics,39,Italy,ITA,2,2,1,5
+1972,1972 Winter Olympics,39,West Germany,FRG,3,1,1,5
+1972,1972 Winter Olympics,39,Finland,FIN,0,4,1,5
+1976,1976 Winter Olympics,40,Italy,ITA,1,2,1,4
+1976,1976 Winter Olympics,40,France,FRA,0,0,1,1
+1976,1976 Winter Olympics,40,Canada,CAN,1,1,1,3
+1976,1976 Winter Olympics,40,Switzerland,SUI,1,3,1,5
+1976,1976 Winter Olympics,40,Finland,FIN,2,4,1,7
+1976,1976 Winter Olympics,40,Norway,NOR,3,3,1,7
+1980,1980 Winter Olympics,41,France,FRA,0,0,1,1
+1980,1980 Winter Olympics,41,Czechoslovakia,TCH,0,0,1,1
+1980,1980 Winter Olympics,41,Bulgaria,BUL,0,0,1,1
+1980,1980 Winter Olympics,41,Netherlands,NED,1,2,1,4
+1980,1980 Winter Olympics,41,Canada,CAN,0,1,1,2
+1980,1980 Winter Olympics,41,Sweden,SWE,3,0,1,4
+1984,1984 Winter Olympics,42,West Germany,FRG,2,1,1,4
+1984,1984 Winter Olympics,42,Switzerland,SUI,2,2,1,5
+1984,1984 Winter Olympics,42,Austria,AUT,0,0,1,1
+1984,1984 Winter Olympics,42,Canada,CAN,2,1,1,4
+1988,1988 Winter Olympics,43,Liechtenstein,LIE,0,0,1,1
+1988,1988 Winter Olympics,43,Yugoslavia,YUG,0,2,1,3
+1988,1988 Winter Olympics,43,France,FRA,1,0,1,2
+1988,1988 Winter Olympics,43,Japan,JPN,0,0,1,1
+1992,1992 Winter Olympics,44,Democratic People's Republic of Korea,PRK,0,0,1,1
+1992,1992 Winter Olympics,44,Republic of Korea,KOR,2,1,1,4
+1992,1992 Winter Olympics,44,France,FRA,3,5,1,9
+1992,1992 Winter Olympics,44,Spain,ESP,0,0,1,1
+1994,1994 Winter Olympics,45,Australia,AUS,0,0,1,1
+1994,1994 Winter Olympics,45,Ukraine,UKR,1,0,1,2
+1994,1994 Winter Olympics,45,Republic of Korea,KOR,4,1,1,6
+1998,1998 Winter Olympics,46,Great Britain,GBR,0,0,1,1
+1998,1998 Winter Olympics,46,Czechia,CZE,1,1,1,3
+1998,1998 Winter Olympics,46,Belgium,BEL,0,0,1,1
+1998,1998 Winter Olympics,46,Sweden,SWE,0,2,1,3
+1998,1998 Winter Olympics,46,Australia,AUS,0,0,1,1
+2002,2002 Winter Olympics,47,Finland,FIN,4,2,1,7
+2002,2002 Winter Olympics,47,Slovenia,SLO,0,0,1,1
+2002,2002 Winter Olympics,47,Japan,JPN,0,1,1,2
+2002,2002 Winter Olympics,47,Belarus,BLR,0,0,1,1
+2002,2002 Winter Olympics,47,Poland,POL,0,1,1,2
+2002,2002 Winter Olympics,47,Estonia,EST,1,1,1,3
+2002,2002 Winter Olympics,47,Great Britain,GBR,1,0,1,2
+2006,2006 Winter Olympics,49,Poland,POL,0,1,1,2
+2006,2006 Winter Olympics,49,Czechia,CZE,1,2,1,4
+2006,2006 Winter Olympics,49,Australia,AUS,1,0,1,2
+2006,2006 Winter Olympics,49,Latvia,LAT,0,0,1,1
+2010,2010 Winter Olympics,57,Belarus,BLR,1,1,1,3
+2010,2010 Winter Olympics,57,Croatia,CRO,0,2,1,3
+2010,2010 Winter Olympics,57,Slovenia,SLO,0,2,1,3
+2010,2010 Winter Olympics,57,Slovakia,SVK,1,1,1,3
+2014,2014 Winter Olympics,58,Ukraine,UKR,1,0,1,2
+2014,2014 Winter Olympics,58,Finland,FIN,1,3,1,5
+2014,2014 Winter Olympics,58,Australia,AUS,0,2,1,3
+2014,2014 Winter Olympics,58,Kazakhstan,KAZ,0,0,1,1
+2014,2014 Winter Olympics,58,Belarus,BLR,5,0,1,6
+2014,2014 Winter Olympics,58,Poland,POL,4,1,1,6
+2018,2018 Winter Olympics,60,Slovenia,SLO,0,1,1,2
+2018,2018 Winter Olympics,60,Kazakhstan,KAZ,0,0,1,1
+2018,2018 Winter Olympics,60,Poland,POL,1,0,1,2
+2018,2018 Winter Olympics,60,Sweden,SWE,7,6,1,14
+2018,2018 Winter Olympics,60,Latvia,LAT,0,0,1,1
+2018,2018 Winter Olympics,60,Australia,AUS,0,2,1,3
+2018,2018 Winter Olympics,60,Liechtenstein,LIE,0,0,1,1
+2022,2022 Winter Olympics,62,Latvia,LAT,0,0,1,1
+2022,2022 Winter Olympics,62,Belgium,BEL,1,0,1,2
+2022,2022 Winter Olympics,62,Australia,AUS,1,2,1,4
+2022,2022 Winter Olympics,62,Poland,POL,0,0,1,1
+2022,2022 Winter Olympics,62,Slovakia,SVK,1,0,1,2
+2022,2022 Winter Olympics,62,Estonia,EST,0,0,1,1
+2022,2022 Winter Olympics,62,Czechia,CZE,1,0,1,2
+1924,1924 Winter Olympics,29,Great Britain,GBR,1,1,2,4
+1928,1928 Winter Olympics,30,United States,USA,2,2,2,6
+1932,1932 Winter Olympics,31,United States,USA,6,4,2,12
+1932,1932 Winter Olympics,31,Germany,GER,0,0,2,2
+1936,1936 Winter Olympics,32,Austria,AUT,1,1,2,4
+1948,1948 Winter Olympics,33,France,FRA,2,1,2,5
+1948,1948 Winter Olympics,33,United States,USA,3,4,2,9
+1948,1948 Winter Olympics,33,Great Britain,GBR,0,0,2,2
+1948,1948 Winter Olympics,33,Finland,FIN,1,3,2,6
+1952,1952 Winter Olympics,34,Germany,GER,3,2,2,7
+1952,1952 Winter Olympics,34,Austria,AUT,2,4,2,8
+1952,1952 Winter Olympics,34,Finland,FIN,3,4,2,9
+1952,1952 Winter Olympics,34,Switzerland,SUI,0,0,2,2
+1956,1956 Winter Olympics,35,United States,USA,2,3,2,7
+1956,1956 Winter Olympics,35,Canada,CAN,0,1,2,3
+1960,1960 Winter Olympics,36,France,FRA,1,0,2,3
+1960,1960 Winter Olympics,36,Sweden,SWE,3,2,2,7
+1968,1968 Winter Olympics,38,France,FRA,4,3,2,9
+1968,1968 Winter Olympics,38,East Germany,GDR,1,2,2,5
+1968,1968 Winter Olympics,38,Norway,NOR,6,6,2,14
+1968,1968 Winter Olympics,38,Finland,FIN,1,2,2,5
+1972,1972 Winter Olympics,39,Czechoslovakia,TCH,1,0,2,3
+1972,1972 Winter Olympics,39,Austria,AUT,1,2,2,5
+1972,1972 Winter Olympics,39,Netherlands,NED,4,3,2,9
+1972,1972 Winter Olympics,39,France,FRA,0,1,2,3
+1972,1972 Winter Olympics,39,Sweden,SWE,1,1,2,4
+1976,1976 Winter Olympics,40,Austria,AUT,2,2,2,6
+1976,1976 Winter Olympics,40,Liechtenstein,LIE,0,0,2,2
+1976,1976 Winter Olympics,40,Sweden,SWE,0,0,2,2
+1980,1980 Winter Olympics,41,United States,USA,6,4,2,12
+1980,1980 Winter Olympics,41,Austria,AUT,3,2,2,7
+1984,1984 Winter Olympics,42,Liechtenstein,LIE,0,0,2,2
+1984,1984 Winter Olympics,42,Sweden,SWE,4,2,2,8
+1984,1984 Winter Olympics,42,France,FRA,0,1,2,3
+1988,1988 Winter Olympics,43,Sweden,SWE,4,0,2,6
+1988,1988 Winter Olympics,43,Italy,ITA,2,1,2,5
+1988,1988 Winter Olympics,43,Norway,NOR,0,3,2,5
+1988,1988 Winter Olympics,43,Czechoslovakia,TCH,0,1,2,3
+1988,1988 Winter Olympics,43,Netherlands,NED,3,2,2,7
+1988,1988 Winter Olympics,43,West Germany,FRG,2,4,2,8
+1988,1988 Winter Olympics,43,Finland,FIN,4,1,2,7
+1988,1988 Winter Olympics,43,Austria,AUT,3,5,2,10
+1992,1992 Winter Olympics,44,Canada,CAN,2,3,2,7
+1992,1992 Winter Olympics,44,Switzerland,SUI,1,0,2,3
+1992,1992 Winter Olympics,44,United States,USA,5,4,2,11
+1992,1992 Winter Olympics,44,Netherlands,NED,1,1,2,4
+1994,1994 Winter Olympics,45,Switzerland,SUI,3,4,2,9
+1994,1994 Winter Olympics,45,Japan,JPN,1,2,2,5
+1994,1994 Winter Olympics,45,People's Republic of China,CHN,0,1,2,3
+1994,1994 Winter Olympics,45,United States,USA,6,5,2,13
+1994,1994 Winter Olympics,45,Great Britain,GBR,0,0,2,2
+1998,1998 Winter Olympics,46,Kazakhstan,KAZ,0,0,2,2
+1998,1998 Winter Olympics,46,Republic of Korea,KOR,3,1,2,6
+1998,1998 Winter Olympics,46,Italy,ITA,2,6,2,10
+1998,1998 Winter Olympics,46,People's Republic of China,CHN,0,6,2,8
+1998,1998 Winter Olympics,46,Belarus,BLR,0,0,2,2
+1998,1998 Winter Olympics,46,Netherlands,NED,5,4,2,11
+2002,2002 Winter Olympics,47,Bulgaria,BUL,0,1,2,3
+2002,2002 Winter Olympics,47,France,FRA,4,5,2,11
+2006,2006 Winter Olympics,49,Republic of Korea,KOR,6,3,2,11
+2006,2006 Winter Olympics,49,Ukraine,UKR,0,0,2,2
+2010,2010 Winter Olympics,57,Poland,POL,1,3,2,6
+2010,2010 Winter Olympics,57,Republic of Korea,KOR,6,6,2,14
+2010,2010 Winter Olympics,57,Japan,JPN,0,3,2,5
+2014,2014 Winter Olympics,58,People's Republic of China,CHN,3,4,2,9
+2014,2014 Winter Olympics,58,Switzerland,SUI,7,2,2,11
+2014,2014 Winter Olympics,58,Republic of Korea,KOR,3,3,2,8
+2018,2018 Winter Olympics,60,New Zealand,NZL,0,0,2,2
+2018,2018 Winter Olympics,60,Spain,ESP,0,0,2,2
+2018,2018 Winter Olympics,60,People's Republic of China,CHN,1,6,2,9
+2022,2022 Winter Olympics,62,France,FRA,5,7,2,14
+2022,2022 Winter Olympics,62,People's Republic of China,CHN,9,4,2,15
+2022,2022 Winter Olympics,62,Republic of Korea,KOR,2,5,2,9
+2022,2022 Winter Olympics,62,Hungary,HUN,1,0,2,3
+2022,2022 Winter Olympics,62,Slovenia,SLO,2,3,2,7
+1924,1924 Winter Olympics,29,Finland,FIN,4,4,3,11
+1924,1924 Winter Olympics,29,France,FRA,0,0,3,3
+1932,1932 Winter Olympics,31,Norway,NOR,3,4,3,10
+1936,1936 Winter Olympics,32,United States,USA,1,0,3,4
+1936,1936 Winter Olympics,32,Finland,FIN,1,2,3,6
+1936,1936 Winter Olympics,32,Norway,NOR,7,5,3,15
+1936,1936 Winter Olympics,32,Sweden,SWE,2,2,3,7
+1948,1948 Winter Olympics,33,Norway,NOR,4,3,3,10
+1948,1948 Winter Olympics,33,Switzerland,SUI,3,4,3,10
+1948,1948 Winter Olympics,33,Sweden,SWE,4,3,3,10
+1960,1960 Winter Olympics,36,Austria,AUT,1,2,3,6
+1960,1960 Winter Olympics,36,Finland,FIN,2,3,3,8
+1960,1960 Winter Olympics,36,United States,USA,3,4,3,10
+1964,1964 Winter Olympics,37,Italy,ITA,0,1,3,4
+1964,1964 Winter Olympics,37,Germany,GER,3,3,3,9
+1964,1964 Winter Olympics,37,Austria,AUT,4,5,3,12
+1964,1964 Winter Olympics,37,Finland,FIN,3,4,3,10
+1968,1968 Winter Olympics,38,Netherlands,NED,3,3,3,9
+1968,1968 Winter Olympics,38,Sweden,SWE,3,2,3,8
+1968,1968 Winter Olympics,38,Soviet Union,URS,5,5,3,13
+1968,1968 Winter Olympics,38,West Germany,FRG,2,2,3,7
+1972,1972 Winter Olympics,39,United States,USA,3,2,3,8
+1972,1972 Winter Olympics,39,Switzerland,SUI,4,3,3,10
+1972,1972 Winter Olympics,39,Soviet Union,URS,8,5,3,16
+1976,1976 Winter Olympics,40,Netherlands,NED,1,2,3,6
+1976,1976 Winter Olympics,40,West Germany,FRG,2,5,3,10
+1980,1980 Winter Olympics,41,West Germany,FRG,0,2,3,5
+1980,1980 Winter Olympics,41,Switzerland,SUI,1,1,3,5
+1980,1980 Winter Olympics,41,Finland,FIN,1,5,3,9
+1988,1988 Winter Olympics,43,Canada,CAN,0,2,3,5
+1988,1988 Winter Olympics,43,United States,USA,2,1,3,6
+1992,1992 Winter Olympics,44,Sweden,SWE,1,0,3,4
+1992,1992 Winter Olympics,44,Finland,FIN,3,1,3,7
+1992,1992 Winter Olympics,44,Czechoslovakia,TCH,0,0,3,3
+1994,1994 Winter Olympics,45,Netherlands,NED,0,1,3,4
+1994,1994 Winter Olympics,45,Slovenia,SLO,0,0,3,3
+1998,1998 Winter Olympics,46,Switzerland,SUI,2,2,3,7
+1998,1998 Winter Olympics,46,Russian Federation,RUS,9,6,3,18
+2006,2006 Winter Olympics,49,Finland,FIN,0,6,3,9
+2010,2010 Winter Olympics,57,Switzerland,SUI,6,0,3,9
+2010,2010 Winter Olympics,57,Italy,ITA,1,1,3,5
+2010,2010 Winter Olympics,57,Netherlands,NED,4,1,3,8
+2014,2014 Winter Olympics,58,Great Britain,GBR,1,1,3,5
+2014,2014 Winter Olympics,58,Japan,JPN,1,4,3,8
+2014,2014 Winter Olympics,58,Latvia,LAT,1,1,3,5
+2014,2014 Winter Olympics,58,Czechia,CZE,2,4,3,9
+2018,2018 Winter Olympics,60,Czechia,CZE,2,2,3,7
+1948,1948 Winter Olympics,33,Austria,AUT,1,3,4,8
+1952,1952 Winter Olympics,34,Sweden,SWE,0,0,4,4
+1956,1956 Winter Olympics,35,Austria,AUT,4,3,4,11
+1956,1956 Winter Olympics,35,Sweden,SWE,2,4,4,10
+1964,1964 Winter Olympics,37,United States,USA,1,2,4,7
+1968,1968 Winter Olympics,38,Austria,AUT,3,4,4,11
+1968,1968 Winter Olympics,38,Switzerland,SUI,0,2,4,6
+1976,1976 Winter Olympics,40,United States,USA,3,3,4,10
+1984,1984 Winter Olympics,42,Norway,NOR,3,2,4,9
+1984,1984 Winter Olympics,42,Czechoslovakia,TCH,0,2,4,6
+1992,1992 Winter Olympics,44,Italy,ITA,4,6,4,14
+1992,1992 Winter Olympics,44,Japan,JPN,1,2,4,7
+1994,1994 Winter Olympics,45,Austria,AUT,2,3,4,9
+1994,1994 Winter Olympics,45,Canada,CAN,3,6,4,13
+1994,1994 Winter Olympics,45,France,FRA,0,1,4,5
+1994,1994 Winter Olympics,45,Russian Federation,RUS,11,8,4,23
+1998,1998 Winter Olympics,46,Japan,JPN,5,1,4,10
+1998,1998 Winter Olympics,46,United States,USA,6,3,4,13
+1998,1998 Winter Olympics,46,Canada,CAN,6,5,4,15
+2002,2002 Winter Olympics,47,People's Republic of China,CHN,2,2,4,8
+2002,2002 Winter Olympics,47,Russian Federation,RUS,5,4,4,13
+2006,2006 Winter Olympics,49,Netherlands,NED,3,2,4,9
+2006,2006 Winter Olympics,49,France,FRA,3,2,4,9
+2010,2010 Winter Olympics,57,Czechia,CZE,2,0,4,6
+2010,2010 Winter Olympics,57,People's Republic of China,CHN,5,2,4,11
+2010,2010 Winter Olympics,57,Finland,FIN,0,1,4,5
+2010,2010 Winter Olympics,57,Sweden,SWE,5,2,4,11
+2014,2014 Winter Olympics,58,Slovenia,SLO,2,2,4,8
+2018,2018 Winter Olympics,60,Switzerland,SUI,5,6,4,15
+2018,2018 Winter Olympics,60,Japan,JPN,4,5,4,13
+2018,2018 Winter Olympics,60,Great Britain,GBR,1,0,4,5
+2018,2018 Winter Olympics,60,Finland,FIN,1,1,4,6
+2018,2018 Winter Olympics,60,Republic of Korea,KOR,5,8,4,17
+2022,2022 Winter Olympics,62,Netherlands,NED,8,5,4,17
+2022,2022 Winter Olympics,62,Finland,FIN,2,2,4,8
+2022,2022 Winter Olympics,62,Austria,AUT,7,7,4,18
+1928,1928 Winter Olympics,30,Norway,NOR,6,4,5,15
+1932,1932 Winter Olympics,31,Canada,CAN,1,1,5,7
+1972,1972 Winter Olympics,39,Norway,NOR,2,5,5,12
+1988,1988 Winter Olympics,43,Switzerland,SUI,5,5,5,15
+1992,1992 Winter Olympics,44,Norway,NOR,9,6,5,20
+1994,1994 Winter Olympics,45,Norway,NOR,10,11,5,26
+1994,1994 Winter Olympics,45,Finland,FIN,0,1,5,6
+1998,1998 Winter Olympics,46,France,FRA,2,1,5,8
+1998,1998 Winter Olympics,46,Norway,NOR,10,10,5,25
+2002,2002 Winter Olympics,47,Sweden,SWE,0,2,5,7
+2002,2002 Winter Olympics,47,Italy,ITA,4,4,5,13
+2006,2006 Winter Olympics,49,People's Republic of China,CHN,2,4,5,11
+2006,2006 Winter Olympics,49,Switzerland,SUI,5,4,5,14
+2006,2006 Winter Olympics,49,Sweden,SWE,7,2,5,14
+2010,2010 Winter Olympics,57,Canada,CAN,14,7,5,26
+2014,2014 Winter Olympics,58,Germany,GER,8,6,5,19
+2014,2014 Winter Olympics,58,Austria,AUT,4,8,5,17
+2014,2014 Winter Olympics,58,Canada,CAN,10,10,5,25
+2018,2018 Winter Olympics,60,Italy,ITA,3,2,5,10
+2022,2022 Winter Olympics,62,Germany,GER,12,10,5,27
+2022,2022 Winter Olympics,62,Sweden,SWE,8,5,5,18
+1924,1924 Winter Olympics,29,Norway,NOR,4,7,6,17
+1952,1952 Winter Olympics,34,Norway,NOR,7,3,6,16
+1956,1956 Winter Olympics,35,Soviet Union,URS,7,3,6,16
+1964,1964 Winter Olympics,37,Soviet Union,URS,11,8,6,25
+1964,1964 Winter Olympics,37,Norway,NOR,3,6,6,15
+1980,1980 Winter Olympics,41,Norway,NOR,1,3,6,10
+1980,1980 Winter Olympics,41,Soviet Union,URS,10,6,6,22
+1984,1984 Winter Olympics,42,Finland,FIN,4,3,6,13
+1984,1984 Winter Olympics,42,East Germany,GDR,9,9,6,24
+1988,1988 Winter Olympics,43,East Germany,GDR,9,10,6,25
+1992,1992 Winter Olympics,44,Germany,GER,10,10,6,26
+1998,1998 Winter Olympics,46,Finland,FIN,2,4,6,12
+2002,2002 Winter Olympics,47,Switzerland,SUI,3,2,6,11
+2006,2006 Winter Olympics,49,Germany,GER,11,12,6,29
+2006,2006 Winter Olympics,49,Italy,ITA,5,0,6,11
+2010,2010 Winter Olympics,57,Norway,NOR,9,8,6,23
+2010,2010 Winter Olympics,57,France,FRA,2,3,6,11
+2010,2010 Winter Olympics,57,Austria,AUT,4,6,6,16
+2014,2014 Winter Olympics,58,Italy,ITA,0,2,6,8
+2014,2014 Winter Olympics,58,Sweden,SWE,2,7,6,15
+2018,2018 Winter Olympics,60,United States,USA,9,8,6,23
+2018,2018 Winter Olympics,60,France,FRA,5,4,6,15
+2018,2018 Winter Olympics,60,Netherlands,NED,8,6,6,20
+2018,2018 Winter Olympics,60,Austria,AUT,5,3,6,14
+2022,2022 Winter Olympics,62,Switzerland,SUI,7,2,6,15
+1972,1972 Winter Olympics,39,East Germany,GDR,4,3,7,14
+1976,1976 Winter Olympics,40,East Germany,GDR,7,5,7,19
+1980,1980 Winter Olympics,41,East Germany,GDR,9,7,7,23
+2002,2002 Winter Olympics,47,Canada,CAN,7,3,7,17
+2002,2002 Winter Olympics,47,Norway,NOR,13,5,7,25
+2006,2006 Winter Olympics,49,Canada,CAN,7,10,7,24
+2006,2006 Winter Olympics,49,Austria,AUT,9,7,7,23
+2006,2006 Winter Olympics,49,United States,USA,9,9,7,25
+2010,2010 Winter Olympics,57,Germany,GER,10,13,7,30
+2010,2010 Winter Olympics,57,Russian Federation,RUS,3,5,7,15
+2014,2014 Winter Olympics,58,France,FRA,4,4,7,15
+2018,2018 Winter Olympics,60,Germany,GER,14,10,7,31
+2022,2022 Winter Olympics,62,United States,USA,8,10,7,25
+1976,1976 Winter Olympics,40,Soviet Union,URS,13,6,8,27
+1992,1992 Winter Olympics,44,Austria,AUT,6,7,8,21
+1992,1992 Winter Olympics,44,Unified Team,EUN,9,6,8,23
+1994,1994 Winter Olympics,45,Italy,ITA,7,5,8,20
+1994,1994 Winter Olympics,45,Germany,GER,9,7,8,24
+1998,1998 Winter Olympics,46,Germany,GER,12,9,8,29
+2002,2002 Winter Olympics,47,Germany,GER,12,16,8,36
+2006,2006 Winter Olympics,49,Russian Federation,RUS,8,6,8,22
+2022,2022 Winter Olympics,62,Italy,ITA,2,7,8,17
+1960,1960 Winter Olympics,36,Soviet Union,URS,7,5,9,21
+1984,1984 Winter Olympics,42,Soviet Union,URS,6,10,9,25
+1988,1988 Winter Olympics,43,Soviet Union,URS,11,9,9,29
+1998,1998 Winter Olympics,46,Austria,AUT,3,5,9,17
+2006,2006 Winter Olympics,49,Norway,NOR,2,8,9,19
+2014,2014 Winter Olympics,58,Norway,NOR,11,6,9,26
+2014,2014 Winter Olympics,58,Russian Federation,RUS,10,10,9,29
+2014,2014 Winter Olympics,58,Netherlands,NED,8,7,9,24
+2018,2018 Winter Olympics,60,ROC,ROC,2,6,9,17
+2022,2022 Winter Olympics,62,Japan,JPN,3,6,9,18
+2002,2002 Winter Olympics,47,Austria,AUT,3,4,10,17
+2014,2014 Winter Olympics,58,United States,USA,9,9,10,28
+2018,2018 Winter Olympics,60,Canada,CAN,11,8,10,29
+2002,2002 Winter Olympics,47,United States,USA,10,13,11,34
+2018,2018 Winter Olympics,60,Norway,NOR,14,14,11,39
+2010,2010 Winter Olympics,57,United States,USA,9,15,13,37
+2022,2022 Winter Olympics,62,Norway,NOR,16,8,13,37
+2022,2022 Winter Olympics,62,ROC,ROC,6,12,14,32
+2022,2022 Winter Olympics,62,Canada,CAN,4,8,14,26

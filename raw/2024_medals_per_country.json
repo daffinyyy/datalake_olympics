@@ -1,0 +1,18 @@
+{
+    "name": "2024_medals_per_country",
+    "source": "https://www.kaggle.com/datasets/piterfm/paris-2024-olympic-summer-games/data",
+    "description": "dados olímpicos de 2024",
+    "columns": {
+        "country_code": "object",
+        "country": "object",
+        "country_long": "object",
+        "Gold Medal": "int64",
+        "Silver Medal": "int64",
+        "Bronze Medal": "int64",
+        "Total": "int64"
+    },
+    "num_rows": 92,
+    "num_columns": 7,
+    "collected_at": "2026-03-28",
+    "observations": ""
+}
